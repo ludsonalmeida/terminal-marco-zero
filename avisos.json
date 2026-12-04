@@ -1,0 +1,10 @@
+{
+  "avisos": [
+    {
+      "id": "v0.2.10-reabrir-abas",
+      "data": "2026-12-04T13:50:00Z",
+      "titulo": "Fechou sem querer? Suas abas voltam de onde pararam",
+      "texto": "Na versão 0.2.10, o Terminal guarda os agentes abertos. Ao abrir de novo, a faixa do topo oferece Reabrir tudo: cada aba volta na mesma pasta e na mesma conversa. Atalho: Ctrl+Shift+T. Meus projetos e as etiquetas também ficam guardados."
+    }
+  ]
+}
