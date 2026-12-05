@@ -1,6 +1,12 @@
 {
   "avisos": [
     {
+      "id": "v0.2.12-agente-abre-direto",
+      "data": "2026-12-05T23:41:53.319Z",
+      "titulo": "O agente abre direto, também em computador novo",
+      "texto": "Na versão 0.2.12, o agente não fica mais parado em Levantando. Ao reabrir o Terminal, você escolhe voltar às conversas ou começar do zero. E dá pra arrastar as abas pra mudar a ordem (ou Ctrl+Shift+PageUp e PageDown)."
+    },
+    {
       "id": "v0.2.10-reabrir-abas",
       "data": "2026-12-04T13:50:00Z",
       "titulo": "Fechou o Terminal sem querer: suas abas voltam de onde pararam",
