@@ -1,6 +1,12 @@
 {
   "avisos": [
     {
+      "id": "v0.2.16-remoto-consumo",
+      "data": "2026-12-06T02:27:57.321Z",
+      "titulo": "Controle remoto num clique e seu consumo à vista",
+      "texto": "Na versão 0.2.16, cada aba tem o botão Controle remoto: um clique e você continua a conversa pelo celular. A barra de baixo mostra o contexto e os seus limites de 5 horas e da semana. Passe o mouse pra ver quando cada um volta a zero."
+    },
+    {
       "id": "v0.2.15-marcao-unico",
       "data": "2026-12-06T02:12:08.622Z",
       "titulo": "O Marcão ficou no topo e conduz as fases",
