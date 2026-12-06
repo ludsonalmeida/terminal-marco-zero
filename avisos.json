@@ -1,6 +1,12 @@
 {
   "avisos": [
     {
+      "id": "v0.2.15-marcao-unico",
+      "data": "2026-12-06T02:12:08.622Z",
+      "titulo": "O Marcão ficou no topo e conduz as fases",
+      "texto": "Na versão 0.2.15, o Marcão é um botão só, no topo. Conforme vocês conversam, a jornada marca a fase em que o seu projeto está. E Ctrl + roda do mouse aumenta ou diminui a letra do terminal."
+    },
+    {
       "id": "v0.2.14-reparo",
       "data": "2026-12-06T01:23:54.769Z",
       "titulo": "O Terminal se repara sozinho",
