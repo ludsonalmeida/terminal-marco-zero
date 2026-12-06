@@ -1,6 +1,12 @@
 {
   "avisos": [
     {
+      "id": "v0.2.14-reparo",
+      "data": "2026-12-06T01:23:54.769Z",
+      "titulo": "O Terminal se repara sozinho",
+      "texto": "Na versão 0.2.14, se faltar um arquivo da instalação, o Terminal abre uma tela de reparo e reinstala com um clique. Suas conversas e projetos ficam onde estão."
+    },
+    {
       "id": "v0.2.13-letra-ctrl",
       "data": "2026-12-06T00:15:51.547Z",
       "titulo": "Aumente a letra do terminal com Ctrl +",
