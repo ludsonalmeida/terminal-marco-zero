@@ -1,6 +1,12 @@
 {
   "avisos": [
     {
+      "id": "v0.2.13-letra-ctrl",
+      "data": "2026-12-06T00:15:51.547Z",
+      "titulo": "Aumente a letra do terminal com Ctrl +",
+      "texto": "Na versão 0.2.13, Ctrl + aumenta a letra do terminal e Ctrl - diminui, no teclado numérico ou no comum. Ctrl 0 volta ao normal. O tamanho vale pra todas as abas e fica guardado."
+    },
+    {
       "id": "v0.2.12-agente-abre-direto",
       "data": "2026-12-05T23:41:53.319Z",
       "titulo": "O agente abre direto, também em computador novo",
