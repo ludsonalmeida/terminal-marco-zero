@@ -1,6 +1,12 @@
 {
   "avisos": [
     {
+      "id": "v0.2.17-mais-alt",
+      "data": "2026-12-07T23:40:24.357Z",
+      "titulo": "O botão + ficou enxuto e o Alt parou de abrir menu",
+      "texto": "Na versão 0.2.17, o + abre só Marcão, Claude e, se você tiver, o Codex. Apertar Alt não mostra mais a barra File, Edit, View. E pergunta rápida pro Claude não cria mais uma pasta nova a cada aba."
+    },
+    {
       "id": "v0.2.16-remoto-consumo",
       "data": "2026-12-06T02:27:57.321Z",
       "titulo": "Controle remoto num clique e seu consumo à vista",
