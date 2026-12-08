@@ -1,6 +1,12 @@
 {
   "avisos": [
     {
+      "id": "v0.2.22-ver-todos",
+      "data": "2026-12-08T22:07:48.623Z",
+      "titulo": "Meus projetos ficou enxuto",
+      "texto": "Na versão 0.2.22, a lista mostra os 10 projetos mais recentes. Clique em Ver todos pra achar qualquer outro pela busca. E tem botão Letra no topo pra trocar a fonte do terminal."
+    },
+    {
       "id": "v0.2.19-previa-ao-vivo",
       "data": "2026-12-08T15:19:59.465Z",
       "titulo": "Sua página aparece ao lado da conversa",
