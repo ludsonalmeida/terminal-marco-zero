@@ -1,6 +1,12 @@
 {
   "avisos": [
     {
+      "id": "v0.2.19-previa-ao-vivo",
+      "data": "2026-12-08T15:19:59.465Z",
+      "titulo": "Sua página aparece ao lado da conversa",
+      "texto": "Quando o agente sobe a página do seu projeto, ela abre sozinha à direita. Use a chave Celular pra ver em 390 px. Se o servidor parar, a prévia avisa e volta sozinha."
+    },
+    {
       "id": "v0.2.18-aviso-tempo",
       "data": "2026-12-08T00:08:22.665Z",
       "titulo": "O aviso mostra quanto falta pra sumir",
