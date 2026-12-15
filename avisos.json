@@ -1,6 +1,12 @@
 {
   "avisos": [
     {
+      "id": "v0.2.23-nunca-trava",
+      "data": "2026-12-15T20:35:35.042Z",
+      "titulo": "A instalação não trava mais",
+      "texto": "Na versão 0.2.23, cada etapa tem tempo limite e botão pra seguir. O download mostra a porcentagem, e o Terminal instala sozinho o que faltar. Se algo falhar, Copiar diagnóstico mostra pro suporte onde parou."
+    },
+    {
       "id": "v0.2.22-ver-todos",
       "data": "2026-12-08T22:07:48.623Z",
       "titulo": "Meus projetos ficou enxuto",
