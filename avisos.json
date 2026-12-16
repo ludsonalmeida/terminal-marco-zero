@@ -1,6 +1,12 @@
 {
   "avisos": [
     {
+      "id": "v0.2.24-pergunta-a-vista",
+      "data": "2026-12-16T17:55:59.000Z",
+      "titulo": "A pergunta do Claude Code aparece inteira",
+      "texto": "Na versão 0.2.24, o aviso de demora não cobre mais as perguntas que o Claude Code faz ao abrir. Você lê e responde com as setas e o Enter. O agente também abre com o navegador desligado. Se você já ligou o seu, ele continua ligado."
+    },
+    {
       "id": "v0.2.23-nunca-trava",
       "data": "2026-12-15T20:35:35.042Z",
       "titulo": "A instalação não trava mais",
